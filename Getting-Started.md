@@ -7,6 +7,6 @@
 
 ## Clone
 ```bash
-git clone https://github.com/<YOU>/hivemind.exe.git
+git clone https://github.com/obymael/hivemind.exe.git
 cd hivemind.exe
 ```
